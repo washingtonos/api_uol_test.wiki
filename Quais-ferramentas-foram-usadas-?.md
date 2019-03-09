@@ -15,3 +15,10 @@
 * Muito rápido, código aberto, API JDBC
 * Banco de dados em memória
 * [Veja mais](http://www.h2database.com/html/main.html)
+
+# GitHub
+* Serviço para usar Git e realizar versionamento de código de forma gratuita (Repositório)
+* Fácil controle do código 
+* Criação de documentações com Wiki
+* Reúne as equipes para resolver problemas, avançar ideias e aprender uns com os outros ao longo do caminho.
+* [Veja mais](https://github.com/)
