@@ -3,3 +3,8 @@
 * Permitindo uma melhor organização nos projetos, por conta da organização das configurações.
 * Configuração com base em convenções.
 * Servidor Tomcat embarcado, facilitando a execução do projeto.
+
+# Swagger - API para Framework
+* Ferramenta opensource que serve de suporte para os devenvolvedores consguirem entregar uma API bem documentada que possa ser usada por terceiros.
+* A documentação pode ser construída manualmente ou automaticamente.
+* É uma excelente ferramenta para entender como as APIs funcioam
