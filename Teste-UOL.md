@@ -22,7 +22,7 @@ Ao criar um cliente, apenas para fins estatísticos e históricos, busque qual a
 Tenha em mente que a consulta de Cliente por ID será altamente requisitada.
 
 Junto com o código é necessário entregar uma documentação que contenha os itens abaixo:
-- [https://github.com/washingtonos/api_uol_test/wiki/Como-usar-os-servi%C3%A7os-%3F](Como usar os serviços)
+- [Como usar os serviços](https://github.com/washingtonos/api_uol_test/wiki/Como-usar-os-servi%C3%A7os-%3F)
 - Quais ferramentas foram usadas (e porque essas foram as escolhidas)
 - Qualquer infraestrutura adicional necessária para executar, testar, empacotar e entregar seu projeto
 - Como executar, testar, empacotar e entregar o seu projeto
