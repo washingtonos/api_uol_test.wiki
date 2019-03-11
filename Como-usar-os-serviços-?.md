@@ -16,6 +16,4 @@ OBS: Para os serviços de GET por ID, POST, PUT, DELETE deve ser preenchido Para
 
 ![Serviço GET clientes](https://i.imgur.com/LgO94FY.png)
 
-Qualquer dúvida na utilização dos serviços, pode seguir o vídeo como exemplo:
-
-**[Utilização da API](https://www.youtube.com/watch?v=O5AphRHwh3g&t)**
+** Qualquer dúvida na utilização dos serviços, pode seguir o vídeo como exemplo - [Utilização da API](https://www.youtube.com/watch?v=O5AphRHwh3g&t)**
