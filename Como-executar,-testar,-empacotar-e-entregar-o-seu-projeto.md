@@ -23,3 +23,5 @@
 # (3) Empacotar e entregar o seu projeto
 
 3. Ao rodar o comando anterior (1) mvn install será gerado uma pasta target na raiz do seu projeto contendo os jar pode zipar e fazer o deploy em qualquer servidor por exemplo WebLogic.
+![target](https://i.imgur.com/5X4Ybp5.png)
+![uol_jar](https://i.imgur.com/1rj1DJL.png)
