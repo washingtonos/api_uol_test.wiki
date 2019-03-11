@@ -7,10 +7,9 @@ Depois de acessar a URL, deve clicar em "cliente-controller" e terá a visualiza
 ![Swagger - Utilização](https://i.imgur.com/4cw59Zo.png)
 
 Para utilização dos serviços: (Selecione um serviço)
+OBS: Para os serviços de GET por ID, POST, PUT, DELETE deve ser preenchido Parameters e depois clicar em "Try it out!"
 
 ![Utilização do serviço POST](https://i.imgur.com/Yj00rLn.png)
-
-OBS: Para os serviços de GET por ID, POST, PUT, DELETE deve ser preenchido Parameters e depois clicar em "Try it out!"
 
 Para o serviço de GET (patch "clientes") apenas clicar em "Try it out!", seguir exemplo : 
 
