@@ -18,4 +18,4 @@ Para o serviço de GET (patch "clientes") apenas clicar em "Try it out!", seguir
 
 Qualquer dúvida na utilização dos serviços, pode seguir o vídeo como exemplo:
 
-[https://www.youtube.com/watch?v=O5AphRHwh3g&t](Utilização da API)
+[Utilização da API](https://www.youtube.com/watch?v=O5AphRHwh3g&t)
