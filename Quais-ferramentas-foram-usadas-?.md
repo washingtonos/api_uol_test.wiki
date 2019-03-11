@@ -27,3 +27,4 @@
 * PaaS, podendo fazer deploy dos serviços, sem se preocupar (ao menos inicialmente) com configurações de hardware e sistema operacional.
 * Contém parceria com mais de 150 serviços que podemos utilizar
 * As aplicações rodam em contêineres inteligentes em um ambiente de tempo de execução totalmente gerenciado, lidamos com tudo o que é crítico para a produção - configuração, orquestração, balanceamento de carga, failovers, criação de log, segurança
+* [Veja mais](https://www.heroku.com/)
